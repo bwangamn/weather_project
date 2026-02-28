@@ -1,0 +1,9 @@
+pyproject.toml
+weather_budy/__init__.py
+weather_budy/fetcher.py
+weather_budy/formatter.py
+weather_budy.egg-info/PKG-INFO
+weather_budy.egg-info/SOURCES.txt
+weather_budy.egg-info/dependency_links.txt
+weather_budy.egg-info/requires.txt
+weather_budy.egg-info/top_level.txt
