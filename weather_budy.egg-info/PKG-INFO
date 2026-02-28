@@ -1,0 +1,4 @@
+Metadata-Version: 2.4
+Name: weather_budy
+Version: 0.1.0
+Requires-Dist: requests
